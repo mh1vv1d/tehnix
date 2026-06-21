@@ -1,0 +1,69 @@
+body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #1c1c1c;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            color: #1fa84d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #262626;
+            border-radius: 10px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #444;
+            text-align: left;
+        }
+
+        .price {
+            color: #1fa84d;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            border: 1px solid #1fa84d;
+            border-radius: 6px;
+            background: transparent;
+            color: #1fa84d;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #1fa84d;
+            color: #000;
+        }
+
+        .back-btn {
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .message {
+            color: #1fa84d;
+            margin-bottom: 10px;
+        }

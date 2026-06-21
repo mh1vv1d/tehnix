@@ -1,0 +1,152 @@
+body {
+            background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .card {
+            background: #1f1f1f;
+            border-radius: 20px;
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.4);
+        }
+
+
+        .input-field {
+            background: #27272a;
+            border: 2px solid #3f3f46;
+            transition: all 0.3s ease;
+        }
+
+        .input-field:focus {
+            border-color: #10b981;
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+        }
+        .header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background: #2a2a2a;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+            box-sizing: border-box;
+        }
+
+        .header {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg,
+                    #2a2a2a 0%,
+                    #515151 50%,
+                    #8b8b8b 100%);
+        }
+
+        .header::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg,
+                    transparent 30%,
+                    rgba(255, 255, 255, 0.15),
+                    transparent 70%);
+            animation: shimmer 15s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+
+
+        .header-left,
+        .header-right {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .city {
+            font-size: 14px;
+            color: #b5b5b5;
+        }
+
+        .store-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #f0f0f0;
+            cursor: pointer;
+            display: inline-block;
+            position: relative;
+            --underline-color: #fff;
+            --underline-height: 1px;
+        }
+
+        .store-name::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: var(--underline-height);
+            background: var(--underline-color);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 220ms ease;
+        }
+
+        .store-name:hover::after,
+        .store-name:focus-visible::after {
+            transform: scaleX(1);
+        }
+
+        .store-name:focus-visible {
+            outline: 2px dashed rgba(255, 255, 255, 0.5);
+            outline-offset: 4px;
+        }
+
+
+        .header-center {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-link {
+            font-size: 16px;
+            color: #dcdcdc;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -3px;
+            width: 0;
+            height: 1px;
+            background: #ffffff;
+            transform: translateX(-50%);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffffff;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+            transition: width 0.3s ease;
+        }
+
+        .phone {
+            font-size: 18px;
+            font-weight: 600;
+            color: #e6e6e6;
+        }
